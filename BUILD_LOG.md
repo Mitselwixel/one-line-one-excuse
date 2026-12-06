@@ -49,8 +49,11 @@ The line (132 characters, one sentence):
 - Kit checks: NOT run in this build-only run (no kit downloaded, per
   task instructions); they run top-level later.
 - Repo: https://github.com/Mitselwixel/one-line-one-excuse
-  (public, created after the 03:21:23Z opening).
-- Commit: verified live via authenticated `gh api` (see report).
+  (public, created 2026-12-06T03:35:37Z, after the 03:21:23Z opening).
+- Commit: 502af3a4fcfb2bbee2eccbb83557b62c497eb1b9, verified live
+  (authenticated `gh api`, commit page matches). About set: description,
+  homepage https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000,
+  topics bounty, make-fun, makefun.
 
 ## Files
 
